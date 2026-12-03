@@ -144,39 +144,38 @@ body.hide-notes .placeholder { color: var(--text-2); background: var(--gray); bo
 /* 街を見下ろす写真は、下寄り（街並み）を見せる */
 .common_thumb > img.demo-crop-low { object-position: center 80%; }
 
-/* ---------- 事業の概要（インフォグラフィック：説明文 → 構想の3つの軸 → 4つの柱） ---------- */
-.vis { font-size: 14px; line-height: 1.9; }
-.vis-lead { font-size: 15px; line-height: 2; }
-.vis-lead strong { color: var(--main); }
-.vis-band { margin-top: 40px; padding: 14px 20px; text-align: center; font-size: 18px; font-weight: 700; line-height: 1.4; color: var(--white); background: var(--black); border-radius: 6px 6px 0 0; }
-.vis-axes { display: grid; grid-template-columns: 1fr; gap: 6px; margin-top: 6px; }
-.vis-axes li { display: flex; align-items: center; gap: 14px; padding: 18px 20px; font-size: 17px; font-weight: 700; line-height: 1.4; background: var(--gray); border-radius: 0 0 6px 6px; }
-.vis-axes li span { display: grid; place-items: center; flex: none; width: 34px; height: 34px; font-family: "Outfit", sans-serif; font-size: 20px; font-weight: 500; color: var(--white); background: var(--main); border-radius: 4px; }
-.vis-arrow { width: 160px; height: 50px; margin: 24px auto 30px; background: linear-gradient(to bottom, rgba(14, 47, 146, .15), var(--main)); clip-path: polygon(0 0, 100% 0, 50% 100%); }
-.vis-title { text-align: center; font-size: 22px; font-weight: 700; line-height: 1.5; }
-.vis-red, .vis-big { margin: 0 2px; font-family: "Outfit", sans-serif; font-size: 1.8em; font-weight: 500; line-height: 1; }
-.vis-red { color: var(--important); }
-.vis-big { color: var(--main); }
-.vis-pillars { display: grid; grid-template-columns: 1fr; gap: 44px 24px; margin-top: 50px; }
-.vis-pillar { position: relative; padding: 46px 24px 28px; color: var(--white); background: var(--main); border-radius: 6px; }
-.vis-pillar-num { position: absolute; top: -26px; left: 50%; display: grid; place-items: center; width: 56px; height: 56px; font-family: "Outfit", sans-serif; font-size: 26px; font-weight: 500; color: var(--white); background: var(--black); border-radius: 6px; transform: translateX(-50%); }
-.vis-pillar-tag { display: inline-block; padding: 0 10px; font-size: 12px; font-weight: 500; line-height: 1.9; color: var(--main); background: var(--sub); border-radius: 4px; }
-.vis-pillar-h { margin-top: 10px; padding-bottom: 16px; font-size: 19px; font-weight: 700; line-height: 1.5; border-bottom: 1px solid rgba(255, 255, 255, .5); }
-.vis-pillar-h .tbd { margin: 4px 0 0; }
-.vis-pillar ul { margin-top: 16px; padding-left: 1.2em; font-size: 14px; line-height: 1.8; }
-.vis-pillar li li, .vis-pillar ul li { list-style: disc; }
-.vis-pillar ul li + li { margin-top: 6px; }
-.vis-foot { margin-top: 24px; text-align: center; font-size: 14px; color: var(--text-2); }
-@media (min-width: 768px) {
-  .vis-lead { font-size: 18px; }
-  .vis-band { font-size: 22px; }
-  .vis-axes { grid-template-columns: repeat(3, 1fr); }
-  .vis-axes li { justify-content: center; font-size: 20px; }
-  .vis-title { font-size: 34px; }
-  .vis-pillars { grid-template-columns: repeat(2, 1fr); }
-}
-@media (min-width: 1100px) {
-  .vis-pillars { grid-template-columns: repeat(4, 1fr); }
+/* ---------- 事業の概要（インフォグラフィック：構想 → 目標を囲む4つの取組） ---------- */
+.hub { font-size: 14px; line-height: 1.9; }
+.hub-lead { font-size: 15px; line-height: 2; }
+.hub-concept { margin-top: 30px; padding: 24px 20px; text-align: center; background: rgba(218, 241, 242, .5); border-radius: 6px; }
+.hub-concept-name { font-size: 17px; font-weight: 700; line-height: 1.6; color: var(--main); }
+.hub-axes { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; margin-top: 14px; }
+.hub-axes span { padding: 2px 16px; font-size: 14px; font-weight: 500; color: var(--main); background: var(--white); border: 1px solid var(--main); border-radius: 999px; }
+.hub-axes b { font-weight: 400; color: var(--text-2); }
+.hub-map { position: relative; margin-top: 30px; }
+.hub-center { display: grid; place-content: center; width: 180px; height: 180px; margin: 0 auto 20px; text-align: center; line-height: 1.3; background: var(--white); border: 6px solid var(--main); border-radius: 50%; box-shadow: 0 0 0 8px var(--white); }
+.hub-center-year { font-family: "Outfit", sans-serif; font-size: 18px; font-weight: 500; color: var(--main); }
+.hub-center-text { font-size: 15px; font-weight: 700; }
+.hub-center-num { font-size: 18px; font-weight: 700; color: var(--important); }
+.hub-center-num span { font-family: "Outfit", sans-serif; font-size: 46px; font-weight: 500; line-height: 1; }
+.hub-cards { display: grid; grid-template-columns: 1fr; gap: 16px; }
+.hub-card { position: relative; padding: 24px; border: 1px solid var(--line); border-top: 4px solid var(--main); border-radius: 6px; background: var(--white); }
+.hub-icon { position: absolute; top: 20px; right: 22px; font-size: 28px; color: rgba(14, 47, 146, .3); }
+.hub-tag { font-size: 12px; font-weight: 500; color: var(--text-2); }
+.hub-h { margin-top: 2px; padding-right: 40px; font-size: 18px; font-weight: 700; line-height: 1.5; color: var(--main); }
+.hub-card ul { margin-top: 10px; padding-left: 1.2em; }
+.hub-card ul li { list-style: disc; }
+.hub-card ul li::marker { color: var(--main); }
+.hub-foot { margin-top: 20px; text-align: center; font-size: 14px; color: var(--text-2); }
+@media (min-width: 900px) {
+  .hub-lead { font-size: 17px; }
+  .hub-concept-name { font-size: 22px; }
+  /* 4つの取組を2×2に並べ、中央に目標の円を重ねる */
+  .hub-cards { grid-template-columns: 1fr 1fr; gap: 24px; }
+  .hub-center { position: absolute; top: 50%; left: 50%; z-index: 1; width: 200px; height: 200px; margin: 0; transform: translate(-50%, -50%); }
+  .hub-card { min-height: 260px; }
+  .hub-card:nth-child(odd) { padding-right: 110px; }
+  .hub-card:nth-child(even) { padding-left: 110px; }
 }
 
 /* ---------- 成長の道のり：各段のイラスト ---------- */
