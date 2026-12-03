@@ -9,7 +9,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Outfit:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/css/lib.css">
+<link rel="stylesheet" href="assets/css/share.css">
+<link rel="stylesheet" href="assets/css/demo.css">
 </head>
 <body>
 
@@ -25,11 +27,10 @@
 <header class="header">
   <nav class="header_inner" aria-label="推進室サイト">
     <a class="header_logo" href="index.html"><span class="univ">神戸大学</span><span class="org">大学院教育改革推進室</span></a>
-    <a class="header_link" href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i><span>ホーム</span></a>
-    <a class="header_link" href="about.html"><i class="fa-solid fa-building-columns" aria-hidden="true"></i><span>組織について</span></a>
-    <a class="header_link" href="projects/flags.html"><i class="fa-solid fa-flag" aria-hidden="true"></i><span>FLAGs</span></a>
-    <a class="header_link is-current" href="contact.html" aria-current="page"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>お問い合わせ</span></a>
-    <a class="header_link" href="en/index.html" lang="en"><i class="fa-solid fa-globe" aria-hidden="true"></i><span>English</span></a>
+    <a class="header_link" href="index.html">TOP</a>
+    <a class="header_link" href="about.html">組織について</a>
+    <a class="header_link" href="projects/flags.html">FLAGs</a>
+    <a class="header_link is-current" href="contact.html" aria-current="page">お問い合わせ</a>
   </nav>
 </header>
 
@@ -37,16 +38,16 @@
   <div class="common_inner">
     <section class="common_top">
       <div class="common_pan"><a href="index.html">TOP</a> ＞ お問い合わせ</div>
-      <h1 class="common_h1">お問い合わせ</h1>
+      <h1 class="common_h1"><span class="main">お問い合わせ</span></h1>
       <div class="common_sub">
-        <a class="common_sub-link" href="#desk"><span><i class="fa-solid fa-envelope" aria-hidden="true"></i>お問い合わせ先</span></a>
-        <a class="common_sub-link" href="#by-purpose"><span><i class="fa-solid fa-signs-post" aria-hidden="true"></i>目的別の窓口</span></a>
+        <a class="common_sub-link" href="#desk"><span><span><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>お問い合わせ先</span></a>
+        <a class="common_sub-link" href="#by-purpose"><span><span><i class="fa-solid fa-signs-post" aria-hidden="true"></i></span>目的別の窓口</span></a>
       </div>
     </section>
 
     <section class="common_section" id="desk">
       <div class="common_box">
-        <h2 class="common_h2">お問い合わせ先</h2>
+        <h2 class="common_h2"><span class="main">お問い合わせ先</span></h2>
         <p class="common_thumb"><img src="assets/img/woods.jpg" alt="" loading="lazy"></p>
       </div>
       <div class="common_wrapper">
@@ -63,7 +64,7 @@
 
     <section class="common_section" id="by-purpose">
       <div class="common_box">
-        <h2 class="common_h2">目的別の窓口</h2>
+        <h2 class="common_h2"><span class="main">目的別の窓口</span></h2>
         <p class="common_thumb"><img src="assets/img/plum-blossom.jpg" alt="" loading="lazy"></p>
       </div>
       <div class="common_wrapper">
@@ -84,6 +85,7 @@
       <a href="about.html">組織について</a>
       <a href="projects/flags.html">FLAGs</a>
       <a href="contact.html">お問い合わせ</a>
+      <a href="en/index.html" lang="en">English</a>
     </div>
     <p class="footer_copy">© Kobe University</p>
   </div>

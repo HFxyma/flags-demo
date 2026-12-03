@@ -1,4 +1,4 @@
-// FLAGs デモ — トップページのヘッダー表示と「要確認」注記の表示切替
+// FLAGs デモ — ヘッダーの表示（参考サイトの .js-show と同じ動き）と「要確認」注記の表示切替
 (function () {
   // トップページ（body.is-top）：メインビジュアルを過ぎたらヘッダーを出す（参考サイトの .js-show と同じ動き）
   var inner = document.querySelector('.header_inner');
@@ -11,6 +11,9 @@
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll);
     onScroll();
+  } else if (inner) {
+    // 下層ページ：ヘッダーを最初から出す（参考サイトの project.js と同じ）
+    inner.classList.add('js-show');
   }
 
   var KEY = 'flags-demo-hide-notes';

@@ -9,7 +9,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Outfit:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/css/lib.css">
+<link rel="stylesheet" href="assets/css/share.css">
+<link rel="stylesheet" href="assets/css/demo.css">
 </head>
 <body>
 
@@ -25,11 +27,10 @@
 <header class="header">
   <nav class="header_inner" aria-label="推進室サイト">
     <a class="header_logo" href="index.html"><span class="univ">神戸大学</span><span class="org">大学院教育改革推進室</span></a>
-    <a class="header_link" href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i><span>ホーム</span></a>
-    <a class="header_link is-current" href="about.html" aria-current="page"><i class="fa-solid fa-building-columns" aria-hidden="true"></i><span>組織について</span></a>
-    <a class="header_link" href="projects/flags.html"><i class="fa-solid fa-flag" aria-hidden="true"></i><span>FLAGs</span></a>
-    <a class="header_link" href="contact.html"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>お問い合わせ</span></a>
-    <a class="header_link" href="en/index.html" lang="en"><i class="fa-solid fa-globe" aria-hidden="true"></i><span>English</span></a>
+    <a class="header_link" href="index.html">TOP</a>
+    <a class="header_link is-current" href="about.html" aria-current="page">組織について</a>
+    <a class="header_link" href="projects/flags.html">FLAGs</a>
+    <a class="header_link" href="contact.html">お問い合わせ</a>
   </nav>
 </header>
 
@@ -37,20 +38,20 @@
   <div class="common_inner">
     <section class="common_top">
       <div class="common_pan"><a href="index.html">TOP</a> ＞ 組織について</div>
-      <h1 class="common_h1">組織について</h1>
-      <div class="common_sub">
-        <a class="common_sub-link" href="#mission"><span><i class="fa-solid fa-compass" aria-hidden="true"></i>ミッション</span></a>
-        <a class="common_sub-link" href="#roles"><span><i class="fa-solid fa-list-check" aria-hidden="true"></i>主な業務</span></a>
-        <a class="common_sub-link" href="#projects"><span><i class="fa-solid fa-flag" aria-hidden="true"></i>取り組む事業</span></a>
-        <a class="common_sub-link" href="#members"><span><i class="fa-solid fa-users" aria-hidden="true"></i>体制・メンバー</span></a>
-        <a class="common_sub-link" href="#access"><span><i class="fa-solid fa-location-dot" aria-hidden="true"></i>所在地</span></a>
+      <h1 class="common_h1"><span class="main">組織について</span></h1>
+      <div class="common_sub demo-many">
+        <a class="common_sub-link" href="#mission"><span><span><i class="fa-solid fa-compass" aria-hidden="true"></i></span>ミッション</span></a>
+        <a class="common_sub-link" href="#roles"><span><span><i class="fa-solid fa-list-check" aria-hidden="true"></i></span>主な業務</span></a>
+        <a class="common_sub-link" href="#projects"><span><span><i class="fa-solid fa-flag" aria-hidden="true"></i></span>取り組む事業</span></a>
+        <a class="common_sub-link" href="#members"><span><span><i class="fa-solid fa-users" aria-hidden="true"></i></span>体制・メンバー</span></a>
+        <a class="common_sub-link" href="#access"><span><span><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>所在地</span></a>
       </div>
     </section>
 
     <section class="common_section" id="mission">
       <div class="common_box">
-        <h2 class="common_h2">ミッション</h2>
-        <p class="common_thumb"><img src="assets/img/kobe-view-clouds.jpg" alt="" loading="lazy"></p>
+        <h2 class="common_h2"><span class="main">ミッション</span></h2>
+        <p class="common_thumb"><img src="assets/img/kobe-view-clouds.jpg" class="demo-crop-low" alt="" loading="lazy"></p>
       </div>
       <div class="common_wrapper">
         <div class="placeholder"><strong>ミッション文（素材待ち）</strong>推進室の目的・設置の経緯</div>
@@ -59,7 +60,7 @@
 
     <section class="common_section" id="roles">
       <div class="common_box">
-        <h2 class="common_h2">主な業務</h2>
+        <h2 class="common_h2"><span class="main">主な業務</span></h2>
         <p class="common_thumb"><img src="assets/img/autumn-park.jpg" alt="" loading="lazy"></p>
       </div>
       <div class="common_wrapper">
@@ -74,8 +75,8 @@
 
     <section class="common_section" id="projects">
       <div class="common_box">
-        <h2 class="common_h2">取り組む事業</h2>
-        <p class="common_thumb"><img src="assets/img/kobe-view-horizon.jpg" alt="" loading="lazy"></p>
+        <h2 class="common_h2"><span class="main">取り組む事業</span></h2>
+        <p class="common_thumb"><img src="assets/img/kobe-view-horizon.jpg" class="demo-crop-low" alt="" loading="lazy"></p>
       </div>
       <div class="common_wrapper">
         <section class="common_item">
@@ -95,7 +96,7 @@
 
     <section class="common_section" id="members">
       <div class="common_box">
-        <h2 class="common_h2">体制・メンバー</h2>
+        <h2 class="common_h2"><span class="main">体制・メンバー</span></h2>
         <p class="common_thumb"><img src="assets/img/green-path.jpg" alt="" loading="lazy"></p>
       </div>
       <div class="common_wrapper">
@@ -111,7 +112,7 @@
 
     <section class="common_section" id="access">
       <div class="common_box">
-        <h2 class="common_h2">所在地</h2>
+        <h2 class="common_h2"><span class="main">所在地</span></h2>
         <p class="common_thumb"><img src="assets/img/rokko-mountains.jpg" alt="" loading="lazy"></p>
       </div>
       <div class="common_wrapper">
@@ -128,6 +129,7 @@
       <a href="about.html">組織について</a>
       <a href="projects/flags.html">FLAGs</a>
       <a href="contact.html">お問い合わせ</a>
+      <a href="en/index.html" lang="en">English</a>
     </div>
     <p class="footer_copy">© Kobe University</p>
   </div>
