@@ -104,10 +104,10 @@
 .journey .step p { margin-bottom: 12px; }
 .journey .step .change { padding: 10px; color: var(--main); background: rgba(218, 241, 242, .5); border-radius: 6px; }
 @media (max-width: 1099px) {
-  .journey { grid-template-columns: 1fr; gap: 30px; }
+  .journey { grid-template-columns: 1fr; gap: 24px; }
   .journey .step { padding: 0 0 0 64px; }
   .journey .step .dot { position: absolute; top: 0; left: 0; }
-  .journey .step::after { top: 44px; bottom: -30px; left: 21px; right: auto; width: 2px; height: auto; }
+  .journey .step::after { top: 44px; bottom: -24px; left: 21px; right: auto; width: 2px; height: auto; }
 }
 /* 1〜4の段（番号・時期・見出し・説明・変化）をそろえ、水色の枠を同じ位置・同じ大きさにする */
 @media (min-width: 1100px) {
@@ -179,9 +179,28 @@ body.hide-notes .placeholder { color: var(--text-2); background: var(--gray); bo
 }
 
 /* ---------- 成長の道のり：各段のイラスト ---------- */
-.journey .illust { position: relative; display: grid; place-items: center; height: 120px; margin: 0 0 16px; color: var(--main); background: rgba(218, 241, 242, .5); border-radius: 6px; }
-.journey .illust-main { font-size: 52px; }
-.journey .illust-acc { position: absolute; right: calc(50% - 62px); bottom: 18px; display: grid; place-items: center; width: 40px; height: 40px; font-size: 18px; color: var(--white); background: var(--main); border: 3px solid var(--white); border-radius: 50%; }
+.journey .illust { position: relative; display: grid; place-items: center; height: 88px; margin: 0 0 12px; color: var(--main); background: rgba(218, 241, 242, .5); border-radius: 6px; }
+.journey .illust-main { font-size: 38px; }
+.journey .illust-acc { position: absolute; right: calc(50% - 46px); bottom: 12px; display: grid; place-items: center; width: 30px; height: 30px; font-size: 13px; color: var(--white); background: var(--main); border: 2px solid var(--white); border-radius: 50%; }
+/* 1列のとき：イラストを左の小さな正方形にし、文章を右に並べて縦の長さを抑える */
+@media (max-width: 1099px) {
+  .journey .step { display: grid; grid-template-columns: 72px minmax(0, 1fr); column-gap: 16px; align-content: start; }
+  .journey .illust { grid-column: 1; grid-row: 1 / span 4; align-self: start; width: 72px; height: 72px; margin: 0; }
+  .journey .illust-main { font-size: 30px; }
+  .journey .illust-acc { right: 4px; bottom: 4px; width: 24px; height: 24px; font-size: 10px; }
+  .journey .step .phase, .journey .step h4, .journey .step p, .journey .step .change { grid-column: 2; }
+  .journey .step h4 { margin: 0 0 4px; }
+  .journey .step p { margin-bottom: 8px; }
+  .journey .step .change { padding: 6px 10px; }
+}
+@media (max-width: 767px) {
+  .journey .step { padding-left: 50px; grid-template-columns: 56px minmax(0, 1fr); column-gap: 12px; }
+  .journey .step .dot { width: 36px; height: 36px; font-size: 14px; }
+  .journey .step::after { top: 36px; left: 17px; }
+  .journey .illust { width: 56px; height: 56px; }
+  .journey .illust-main { font-size: 24px; }
+  .journey .illust-acc { right: 2px; bottom: 2px; width: 20px; height: 20px; font-size: 9px; }
+}
 @media (min-width: 1100px) {
   .journey { grid-template-rows: repeat(6, auto); }
   .journey .step { grid-row: span 6; }
