@@ -166,7 +166,6 @@ body.hide-notes .placeholder { color: var(--text-2); background: var(--gray); bo
 .hub-card ul { margin-top: 10px; padding-left: 1.2em; }
 .hub-card ul li { list-style: disc; }
 .hub-card ul li::marker { color: var(--main); }
-.hub-foot { margin-top: 20px; text-align: center; font-size: 14px; color: var(--text-2); }
 @media (min-width: 900px) {
   .hub-lead { font-size: 17px; }
   .hub-concept-name { font-size: 22px; }
