@@ -91,6 +91,7 @@
 .stat .num.important { color: var(--important); }
 .stat .num small { margin-left: 2px; font-family: "Noto Sans JP", sans-serif; font-size: 16px; font-weight: 700; }
 .stat .cap { margin-top: 10px; font-size: 14px; }
+.stat .when { margin-top: 4px; font-size: 12px; color: var(--text-2); }
 
 /* 成長の道のり */
 .journey { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); font-size: 14px; line-height: 1.9; }
