@@ -51,6 +51,19 @@
   .demo-mv-title { font-size: 38px; }
 }
 
+/* FLAGsページのメインビジュアル：長い事業名と、Font Awesomeのアイコンを使う項目の多いメニュー */
+.demo-mv-title.demo-mv-long { font-size: 20px; line-height: 1.45; white-space: normal; }
+a.demo-mv-logo:hover { color: var(--sub); }
+.top-mv_nav.demo-fa { margin-top: 40px; }
+.top-mv_nav.demo-fa .top-mv_nav-item:not(:first-child) { margin-top: 12px; }
+.top-mv_nav.demo-fa .top-mv_nav-link:before { display: none; }
+.demo-mv-icon { flex: none; width: 24px; margin-right: 10px; font-size: 17px; text-align: center; }
+@media (min-width: 768px) {
+  .demo-mv-title.demo-mv-long { font-size: 28px; }
+  .top-mv_nav.demo-fa .top-mv_nav-link { font-size: 18px; }
+  .demo-mv-icon { width: 30px; margin-right: 15px; font-size: 21px; }
+}
+
 /* ---------- 下層ページの冒頭：構想名などの一文 ---------- */
 .common_lead { margin-top: 20px; text-align: center; font-size: 14px; line-height: 2; }
 @media (min-width: 768px) { .common_lead { font-size: 16px; } }
