@@ -52,7 +52,10 @@
 }
 
 /* FLAGsページのメインビジュアル：長い事業名と、Font Awesomeのアイコンを使う項目の多いメニュー */
-.demo-mv-title.demo-mv-long { font-size: 20px; line-height: 1.45; white-space: normal; }
+.demo-mv-title.demo-mv-long { font-size: 19px; line-height: 1.5; white-space: normal; }
+.top-mv_box.demo-mv-wide { width: calc(100% - 30px); max-width: 360px; padding-right: 15px; }
+.demo-mv-wide .top-mv_h1 { width: auto; margin-top: 50px; }
+.demo-mv-sub { display: block; margin-bottom: 12px; font-size: 12px; font-weight: 500; line-height: 1.6; color: var(--sub); }
 a.demo-mv-logo:hover { color: var(--sub); }
 .top-mv_nav.demo-fa { margin-top: 40px; }
 .top-mv_nav.demo-fa .top-mv_nav-item:not(:first-child) { margin-top: 12px; }
@@ -60,6 +63,8 @@ a.demo-mv-logo:hover { color: var(--sub); }
 .demo-mv-icon { flex: none; width: 24px; margin-right: 10px; font-size: 17px; text-align: center; }
 @media (min-width: 768px) {
   .demo-mv-title.demo-mv-long { font-size: 28px; }
+  .top-mv_box.demo-mv-wide { width: 600px; max-width: none; padding-right: 30px; }
+  .demo-mv-sub { font-size: 15px; }
   .top-mv_nav.demo-fa .top-mv_nav-link { font-size: 18px; }
   .demo-mv-icon { width: 30px; margin-right: 15px; font-size: 21px; }
 }
