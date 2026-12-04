@@ -142,9 +142,6 @@
 body.hide-notes .tbd, body.hide-notes .note-box { display: none; }
 body.hide-notes .placeholder { color: var(--text-2); background: var(--gray); border-style: solid; border-color: var(--line); }
 
-/* 街を見下ろす写真は、下寄り（街並み）を見せる */
-.common_thumb.demo-solid { background: var(--sub); }
-
 /* ---------- 事業の概要（インフォグラフィック：構想 → 目標を囲む4つの取組） ---------- */
 .hub { font-size: 14px; line-height: 1.9; }
 .hub-lead { font-size: 15px; line-height: 2; }
