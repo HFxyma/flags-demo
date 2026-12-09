@@ -54,6 +54,8 @@
 /* FLAGsページのメインビジュアル：長い事業名と、Font Awesomeのアイコンを使う項目の多いメニュー */
 .demo-mv-title.demo-mv-long { font-size: 19px; line-height: 1.5; white-space: normal; }
 .top-mv_box.demo-mv-wide { width: calc(100% - 30px); max-width: 360px; padding-right: 15px; }
+/* 推進室トップ：明るい写真でも名称が読めるよう、名称が枠の中に収まる幅にする */
+.top-mv_box.demo-mv-fit { width: calc(100% - 30px); max-width: 320px; padding-right: 15px; }
 .demo-mv-wide .top-mv_h1 { width: auto; margin-top: 50px; }
 .demo-mv-sub { display: block; margin-bottom: 12px; font-size: 12px; font-weight: 500; line-height: 1.6; color: var(--sub); }
 a.demo-mv-logo:hover { color: var(--sub); }
@@ -64,6 +66,7 @@ a.demo-mv-logo:hover { color: var(--sub); }
 @media (min-width: 768px) {
   .demo-mv-title.demo-mv-long { font-size: 28px; }
   .top-mv_box.demo-mv-wide { width: 600px; max-width: none; padding-right: 30px; }
+  .top-mv_box.demo-mv-fit { width: 480px; max-width: none; padding-right: 30px; }
   .demo-mv-sub { font-size: 15px; }
   .top-mv_nav.demo-fa .top-mv_nav-link { font-size: 18px; }
   .demo-mv-icon { width: 30px; margin-right: 15px; font-size: 21px; }
@@ -235,3 +238,39 @@ body.hide-notes .placeholder { color: var(--text-2); background: var(--gray); bo
 
 /* ページ内リンクが多いページ（FLAGs・組織について）：参考サイトは3つ程度を1行に並べる作りのため、折り返して並べる */
 @media (min-width: 768px) { .common_sub.demo-many { flex-wrap: wrap; gap: 20px 50px; } }
+
+/* ---------- 博士の学位までの道のりと支援（1枚の図） ---------- */
+.rmap { margin-top: 60px; }
+.rmap-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.rmap-grid { display: grid; grid-template-columns: 130px 4fr 2fr 3fr 92px; grid-auto-flow: row dense; gap: 8px; min-width: 760px; font-size: 13px; line-height: 1.5; }
+.rmap-col { padding: 6px 0; font-weight: 700; text-align: center; color: var(--main); border-bottom: 2px solid var(--main); }
+.rmap-col-goal { color: var(--important); border-color: var(--important); }
+.rmap-row { grid-column: 1; display: flex; flex-direction: column; justify-content: center; padding-right: 6px; font-size: 14px; font-weight: 700; }
+.rmap-row small { font-size: 12px; font-weight: 400; color: var(--text-2); }
+.rmap-row-sup { grid-row: span 3; justify-content: flex-start; padding-top: 20px; color: var(--main); }
+.rmap-st { position: relative; display: flex; flex-direction: column; justify-content: center; min-height: 64px; padding: 10px 22px 10px 14px; background: var(--sub); border-radius: 6px; clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, 0 100%); }
+.rmap-st b { font-size: 14px; }
+.rmap-st span { font-family: "Outfit", "Noto Sans JP", sans-serif; color: var(--text-2); }
+.rmap-st.is-ikkan { background: repeating-linear-gradient(135deg, var(--sub) 0 10px, #c9e8ea 10px 20px); }
+.rmap-st .tbd { margin: 4px 0 0; align-self: flex-start; }
+.rmap-goal { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-weight: 700; color: var(--white); background: var(--main); border-radius: 6px; }
+.rmap-goal i { font-size: 20px; }
+.rmap-sup { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin-top: 10px; padding: 10px 12px; font-weight: 500; color: var(--main); background: var(--white); border: 1px solid var(--main); border-radius: 6px; }
+.rmap-sup + .rmap-sup { margin-top: 0; }
+.rmap-sup .tbd { margin-left: 0; }
+.rmap-when { display: none; }
+/* スマートフォン：横に流さず、画面の幅に収まる小さな図にする（支援は全幅に並べ、時期を添える） */
+@media (max-width: 767px) {
+  .rmap-grid { grid-template-columns: 58px 4fr 2fr 3fr 40px; gap: 4px; min-width: 0; font-size: 10px; }
+  .rmap-col { font-size: 11px; }
+  .rmap-row { padding-right: 2px; font-size: 11px; }
+  .rmap-row small { font-size: 9px; }
+  .rmap-st { min-height: 52px; padding: 6px 12px 6px 6px; clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 50%, calc(100% - 8px) 100%, 0 100%); }
+  .rmap-st b { font-size: 11px; line-height: 1.35; }
+  .rmap-st .tbd { padding: 0 3px; font-size: 9px; }
+  .rmap-goal { font-size: 10px; }
+  .rmap-goal i { font-size: 15px; }
+  .rmap-row-sup { padding-top: 14px; }
+  .rmap-grid > .rmap-sup { grid-column: 2 / 6 !important; padding: 8px 10px; font-size: 12px; }
+  .rmap-when { display: inline-block; padding: 0 6px; font-size: 11px; color: var(--white); background: var(--main); border-radius: 999px; }
+}
